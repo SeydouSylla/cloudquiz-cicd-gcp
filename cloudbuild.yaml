@@ -13,7 +13,7 @@ steps:
     entrypoint: npm
     args: ['ci']
 
-  # 2. Lancer les tests automatisés (22 tests). Un échec arrête le pipeline ici.
+  # 2. Lancer les tests automatisés (27 tests). Un échec arrête le pipeline ici.
   - id: test
     name: node:22-alpine
     entrypoint: npm

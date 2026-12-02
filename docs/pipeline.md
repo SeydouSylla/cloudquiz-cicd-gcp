@@ -25,7 +25,7 @@ Le fichier qui décrit le pipeline est [`cloudbuild.yaml`](../cloudbuild.yaml), 
 | Étape | Image utilisée | Ce qu'elle fait | Si elle échoue |
 |---|---|---|---|
 | `install` | `node:22-alpine` | `npm ci` : installe exactement les versions de `package-lock.json` | Le pipeline s'arrête |
-| `test` | `node:22-alpine` | `npm test` : 22 tests automatisés (routes, quiz, scores, base en panne) | **Rien n'est déployé** : la version en ligne ne change pas |
+| `test` | `node:22-alpine` | `npm test` : 27 tests automatisés (routes, quiz, scores, base en panne) | **Rien n'est déployé** : la version en ligne ne change pas |
 | `build` | `gcr.io/cloud-builders/docker` | Construit l'image à partir du `Dockerfile`, avec le commit et la date du build | Le pipeline s'arrête |
 | `push` | `gcr.io/cloud-builders/docker` | Publie l'image dans Artifact Registry | Le pipeline s'arrête |
 | `deploy` | `cloud-sdk:slim` | `gcloud run deploy` : crée une nouvelle **révision** Cloud Run qui reçoit 100 % du trafic | L'ancienne révision continue de servir |
