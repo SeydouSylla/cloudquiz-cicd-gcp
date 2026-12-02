@@ -72,6 +72,7 @@ Le **bandeau de déploiement** en bas de l'application affiche la version, le **
 | [docs/pipeline.md](docs/pipeline.md) | Étapes du pipeline, déclencheur, logs |
 | [docs/rollback.md](docs/rollback.md) | Procédure et démonstration du rollback |
 | [docs/demo.md](docs/demo.md) | Scénarios de démonstration et vidéo |
+| [docs/rapport-cloudquiz.pdf](docs/rapport-cloudquiz.pdf) | Rapport complet du projet (PDF) |
 | [docs/decisions.md](docs/decisions.md) | Journal des décisions techniques |
 | [docs/screenshots/](docs/screenshots/) | Captures : infrastructure, builds, versions, rollback |
 
